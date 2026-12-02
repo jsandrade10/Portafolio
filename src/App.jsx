@@ -362,8 +362,7 @@ const cv = [
   ]],
   ['Formación', [
     ['Arquitectura', 'Universidad San Francisco de Quito · 2018–2022'],
-    ['Intercambio en Arquitectura', 'Universidad de Évora, Portugal · 2022'],
-    ['Bachillerato en Ciencias', 'Colegio Binacional Alemán, Quito · 2017'],
+    ['Taller de Arquitectura', 'Universidad de Évora, Portugal · 2022'],
   ]],
   ['Idiomas', [
     ['Español', 'Lengua materna'],
